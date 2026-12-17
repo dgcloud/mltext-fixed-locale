@@ -17,6 +17,19 @@
     <description>Locks Alfresco's MLPropertyInterceptor to a fixed locale, so d:mltext properties are always read and written with the same value.</description>
     <packaging>jar</packaging>
 
+    <organization>
+        <name>DGCloud</name>
+        <url>https://dgcloud.com.br</url>
+    </organization>
+
+    <developers>
+        <developer>
+            <name>DGCloud</name>
+            <email>contato@dgcloud.com.br</email>
+            <organization>DGCloud</organization>
+        </developer>
+    </developers>
+
     <licenses>
         <license>
             <name>MIT License</name>

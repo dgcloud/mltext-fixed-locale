@@ -17,7 +17,7 @@ to the fixed one, disables ML-awareness, calls the stock logic, and restores bot
 | Property | Default | Meaning |
 |---|---|---|
 | `mltext.fixedLocale.enabled` | `false` | Opt-in. When `false`, stock behaviour. |
-| `mltext.fixedLocale.value` | `pt_BR` | Locale to use. Empty/invalid fails at startup when enabled. |
+| `mltext.fixedLocale.value` | `en` | Locale to use. Empty/invalid fails at startup when enabled. |
 
 ## Install
 ```
