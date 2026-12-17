@@ -44,4 +44,4 @@ Add the jar as a dependency of your repo module (or drop it into `WEB-INF/lib` /
 Checked on ACS 25.3 (REST API and Share, disabled → enabled → disabled): enabled, the same value is read
 for any `Accept-Language`, and only one locale row is stored per property.
 
-License: Apache-2.0.
+License: MIT.
