@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+          http://www.springframework.org/schema/beans/spring-beans-3.0.xsd">
+
+	<!-- Overrides the stock bean (same id, defined in alfresco/node-services-context.xml)
+	     so ml:text/d:mltext properties always use one fixed locale.
+	     Self-contained: move this file with the package to extract the add-on. -->
+	<bean id="mlPropertyInterceptor"
+	      class="br.com.dgcloud.alfresco.mltextfixedlocale.FixedLocaleMLPropertyInterceptor">
+		<property name="nodeService" ref="mlAwareNodeService" />
+		<property name="multilingualContentService" ref="multilingualContentService" />
+		<property name="dictionaryService" ref="dictionaryService" />
+		<property name="enabled" value="${mltext.fixedLocale.enabled}" />
+		<property name="fixedLocale" value="${mltext.fixedLocale.value}" />
+	</bean>
+</beans>
